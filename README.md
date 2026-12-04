@@ -212,3 +212,5 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request.
 ## License
 
 LANBeam is released under the [MIT License](LICENSE).
+
+⚠️ Archived Prototype: This repository is a JavaScript/Node.js proof-of-concept built to test and compare architectural approaches for local network screen sharing. It is now archived and no longer actively maintained.
